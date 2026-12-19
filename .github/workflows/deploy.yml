@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Deploy with wrangler
-        run: npx --yes wrangler@4 pages deploy . --project-name=edt-gh --branch=main --commit-dirty=true
+        run: npx --yes wrangler@4 pages deploy . --project-name=mowan-web --branch=main --commit-dirty=true
         env:
           CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
           CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
